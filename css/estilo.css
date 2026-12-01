@@ -1,0 +1,338 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(250, 240, 223);
+  font-family: Georgia, serif;
+  color: rgb(35, 49, 38);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: rgb(175, 160, 141);
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 12px 20px;
+  gap: 16px;
+}
+
+.logo {
+  width: 15%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo img {
+  width: 100%;
+  max-width: 100px;
+  height: auto;
+}
+
+.menu {
+  width: 75%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  font-size: 20px;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: flex-start;
+  gap: 20px;
+}
+
+.baner {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 300px;
+  background-color: rgb(175, 160, 141);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  text-align: center;
+}
+.baner img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.7;
+}
+
+.baner h1 {
+  position: relative;
+  font-size: 32px;
+  font-weight: normal;
+  color: white;
+}
+
+.Ab {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bs {
+  width: 100%;
+  min-height: 70px;
+  background-color: rgb(175, 160, 141);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.livro1,
+.alimento1 {
+  width: 21%;
+  padding: 12px;
+  background-color: #fffaf2;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.alimento1 img,
+.livro1 img {
+  width: 100%;
+  height: 380px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.alimento1 h2,
+.livro1 h2 {
+  font-size: 20px;
+}
+
+.alimento1 h3 {
+  font-size: 17px;
+  color: rgb(32, 69, 48);
+}
+
+.livro1 h3 {
+  font-size: 15px;
+  font-weight: normal;
+  line-height: 1.5;
+}
+
+.genero {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  background-color: rgb(225, 209, 186);
+  border-radius: 15px;
+}
+
+.generos {
+  width: 20%;
+  padding: 15px 8px;
+  text-align: center;
+  color: white;
+  background-color: rgb(32, 69, 48);
+  border-radius: 12px;
+}
+
+.roda {
+  width: 100%;
+  min-height: 250px;
+  background-color: rgb(32, 69, 48);
+}
+@media (max-width: 768px) {
+  .logo {
+    width: 100%;
+  }
+  .menu {
+    width: 100%;
+    font-size: 16px;
+    gap: 18px;
+  }
+  .alimento1,
+  .livro1 {
+    width: 45%;
+  }
+  .generos {
+    width: 40%;
+  }
+  .livro1 img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu {
+    font-size: 15px;
+    gap: 12px;
+  }
+  .container {
+    padding: 12px;
+  }
+  .alimento1,
+  .livro1 {
+    width: 90%;
+  }
+  .alimento1 img {
+    height: 230px;
+  }
+  .livro1 img {
+    height: 340px;
+  }
+  .generos {
+    width: 45%;
+  }
+  .baner h1 {
+    font-size: 25px;
+  }
+}
+
+.pesquisa {
+  width: 5%;
+  text-align: center;
+  font-size: 28px;
+}
+
+.banner-previa {
+  padding: 35px 25px;
+  background-color: rgb(32, 69, 48);
+  color: rgb(250, 240, 223);
+  text-align: center;
+}
+
+.banner-previa h1 {
+  font-size: 34px;
+  font-weight: normal;
+}
+
+.banner-previa p {
+  margin-top: 8px;
+}
+
+.livro {
+  width: 100%;
+  max-width: 1150px;
+  margin: 25px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 25px;
+}
+
+.livro-imagem {
+  width: 38%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.livro-imagem img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 12px;
+}
+
+.alugar {
+  width: 100%;
+  max-width: 300px;
+  padding: 12px;
+  background-color: rgb(32, 69, 48);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.estrelas {
+  color: #d7a300;
+  font-size: 25px;
+}
+
+.livro-info {
+  width: 58%;
+  padding: 20px;
+  background-color: #fffaf2;
+  border-radius: 15px;
+}
+
+.livro-info h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.livro-info h3 {
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.livro-info p {
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.livro-info blockquote {
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.recomendacoes {
+  width: 100%;
+  padding: 20px 35px;
+  background-color: rgb(175, 160, 141);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+@media (max-width: 768px) {
+  .cabecalho {
+    gap: 10px;
+  }
+
+  .pesquisa {
+    display: none;
+  }
+
+  .livro {
+    flex-direction: column;
+  }
+
+  .livro-imagem,
+  .livro-info {
+    width: 100%;
+  }
+}

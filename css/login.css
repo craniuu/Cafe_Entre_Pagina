@@ -1,0 +1,131 @@
+.conteudo-login {
+  max-width: 1250px;
+  min-height: 560px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.conteudo-login .imagem,
+.conteudo-login .login {
+  width: 50%;
+  border-radius: 15px;
+}
+
+.conteudo-login .imagem {
+  background-color: rgb(32, 69, 48);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px;
+}
+
+.conteudo-login .imagem img {
+  width: 75%;
+  max-width: 330px;
+  height: auto;
+}
+
+.conteudo-login .login {
+  background-color: #fffaf2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+}
+
+.conteudo-login form {
+  width: 100%;
+  max-width: 410px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.conteudo-login form h1 {
+  text-align: center;
+  font-size: 28px;
+}
+
+.conteudo-login input[type="text"],
+.conteudo-login input[type="password"] {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid rgb(175, 160, 141);
+  border-radius: 8px;
+  background-color: rgb(250, 240, 223);
+  font: inherit;
+}
+
+.conteudo-login .opcoes {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.conteudo-login button {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgb(32, 69, 48);
+  color: white;
+  font: inherit;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.conteudo-login .separador,
+.conteudo-login .cadastro {
+  text-align: center;
+}
+
+.rodape-login {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 35px 20px;
+  color: rgb(250, 240, 223);
+}
+
+.rodape-login > div {
+  flex: 1;
+  min-width: 190px;
+}
+
+.rodape-login h3,
+.rodape-login h2 {
+  margin-bottom: 12px;
+}
+
+.rodape-login p {
+  margin-bottom: 8px;
+}
+
+.rodape-login .marca {
+  text-align: center;
+}
+
+.rodape-login .navegacao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+@media (max-width: 768px) {
+  .conteudo-login {
+    flex-direction: column;
+  }
+
+  .conteudo-login .imagem,
+  .conteudo-login .login {
+    width: 100%;
+  }
+
+  .conteudo-login .imagem {
+    min-height: 230px;
+  }
+}
